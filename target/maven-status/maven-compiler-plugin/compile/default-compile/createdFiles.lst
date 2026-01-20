@@ -1,0 +1,8 @@
+com/zona_fit/gui/ZonaFitForma$1.class
+com/zona_fit/gui/ZonaFitForma.class
+com/zona_fit/repository/ClienteRepository.class
+com/zona_fit/service/IClienteService.class
+com/zona_fit/ZonaFitSwing.class
+com/zona_fit/gui/ZonaFitForma$2.class
+com/zona_fit/service/ClienteServiceImpl.class
+com/zona_fit/model/Cliente.class
